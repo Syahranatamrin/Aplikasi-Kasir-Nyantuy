@@ -1,0 +1,6 @@
+{
+  "name": "Aplikasi Kasir Terintegrasi",
+  "description": "Sistem POS Multi-channel dengan Tracking Repeat Order, Bonus Admin Otomatis, Otorisasi Keamanan Pembatalan/Edit, dan Dashboard Owner.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
